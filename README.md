@@ -1,15 +1,17 @@
-## Travel App
+# Napoli Travel Guide (SwiftUI)
 
-A simple travel app ui built using SwiftUI
+A SwiftUI project designed to help tourists explore Naples with ease.
+The app provides reliable, up-to-date information about museums, galleries, shopping malls, and theaters across the city.
 
-## App Screensots
+**Features**
 
-The design has a dark and light theme
+- Browse major cultural and commercial destinations
 
-#### Dark theme
+- View detailed information:
 
-![Dark theme](https://github.com/OrekuD/swiftui-travel-app/blob/development/screenshots/dark.png)
+- Location & navigation
 
-#### Light theme
+- Historical background
 
-![Light theme](https://github.com/OrekuD/swiftui-travel-app/blob/development/screenshots/light.png)
+- Special events
+
